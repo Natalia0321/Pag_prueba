@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Ambiental</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f7ee;
+            color: #333;
+        }
+
+        .header {
+            background-color: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .tab {
+            background-color: #a5d6a7;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            padding: 14px 20px;
+            margin: 0 5px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .tab:hover {
+            background-color: #81c784;
+        }
+
+        .tab.active {
+            background-color: #2e7d32;
+            color: white;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 15px 0;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 24px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Mi primera página web proyecto ambiental</h1>
+    </div>
+
+    <div class="tabs">
+        <button class="tab active">Inicio</button>
+        <button class="tab">Nosotros</button>
+        <button class="tab">Servicios</button>
+        <button class="tab">Galería</button>
+        <button class="tab">Contacto</button>
+    </div>
+
+    <div class="content">
+        <h2>Catálogo de Flores</h2>
+        <p>A continuación se presenta una tabla con nombres de flores y algunas de sus características:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Nombre Científico</th>
+                    <th>Color</th>
+                    <th>Temporada de Floración</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Rosa</td>
+                    <td>Rosa sp.</td>
+                    <td>Variado</td>
+                    <td>Primavera-Verano</td>
+                </tr>
+                <tr>
+                    <td>Girasol</td>
+                    <td>Helianthus annuus</td>
+                    <td>Amarillo</td>
+                    <td>Verano</td>
+                </tr>
+                <tr>
+                    <td>Orquídea</td>
+                    <td>Orchidaceae</td>
+                    <td>Variado</td>
+                    <td>Todo el año</td>
+                </tr>
+                <tr>
+                    <td>Tulipán</td>
+                    <td>Tulipa</td>
+                    <td>Variado</td>
+                    <td>Primavera</td>
+                </tr>
+                <tr>
+                    <td>Margarita</td>
+                    <td>Bellis perennis</td>
+                    <td>Blanco y amarillo</td>
+                    <td>Primavera-Verano</td>
+                </tr>
+                <tr>
+                    <td>Lirio</td>
+                    <td>Lilium</td>
+                    <td>Variado</td>
+                    <td>Verano</td>
+                </tr>
+                <tr>
+                    <td>Dalia</td>
+                    <td>Dahlia</td>
+                    <td>Variado</td>
+                    <td>Verano-Otoño</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#" title="Facebook">📱 Facebook</a>
+            <a href="#" title="Instagram">📷 Instagram</a>
+            <a href="#" title="Twitter">🐦 Twitter</a>
+        </div>
+        <p>&copy; 2025 Mi Primera Página Web Proyecto Ambiental. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // JavaScript para la funcionalidad de las pestañas
+        const tabs = document.querySelectorAll('.tab');
+        
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Eliminar clase active de todas las pestañas
+                tabs.forEach(t => t.classList.remove('active'));
+                // Agregar clase active a la pestaña seleccionada
+                this.classList.add('active');
+                
+                // Aquí se podría agregar lógica para mostrar el contenido correspondiente
+            });
+        });
+    </script>
+</body>
+</html>
